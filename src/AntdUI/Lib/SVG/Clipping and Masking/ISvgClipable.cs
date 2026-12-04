@@ -32,3 +32,4 @@ namespace AntdUI.Svg
         void ResetClip(ISvgRenderer renderer);
     }
 }
+// fd7e69
